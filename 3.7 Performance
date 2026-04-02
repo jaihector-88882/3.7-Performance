@@ -1,0 +1,28 @@
+print("<JaiHea8080>")
+
+import pandas as pd
+import matplotlib.pyplot as plt
+ 
+
+ballroomData = {
+    "Names":    ["Ballroom 1", "Ballroom 2", "Ballroom 3"],
+    "Capacity": [25000, 11000, 5000]
+}
+ 
+ballroomDf = pd.DataFrame(ballroomData)
+print(ballroomDf.to_string(index=True))
+ 
+
+plt.bar(ballroomDf["Names"], ballroomDf["Capacity"], color="steelblue", label="Capacity")
+plt.legend()
+plt.show()
+
+demographicLabels = ["Children", "Adults", "Teens"]
+demographicValues  = [18000, 13000, 10000]
+demographicColors  = ["blue", "orange", "green"]
+ 
+plt.pie(demographicValues, labels=demographicLabels, colors=demographicColors)
+plt.legend(demographicLabels)
+plt.ylabel("Attendees")
+plt.show()
+ 
